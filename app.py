@@ -238,7 +238,7 @@ with gr.Blocks(title="Analista de datos CSV · USTA", theme=tema_usta) as demo:
         "⚠️ **Aviso de privacidad:** No suba archivos con datos personales o confidenciales reales; aunque la aplicación "
         "enmascara patrones sensibles y solo envía resúmenes estadísticos, en la capa gratuita de Gemini Google puede "
         "utilizar las consultas para mejorar sus servicios.\n\n"
-        "*Desarrollado por Jaime Andrés Baquero García, Juan Sebastián López Rivera y Vasty Yineth Olivar Jácome · "
+        "*Desplegado por Jaime Andrés Baquero García, Juan Sebastián López Rivera y Vasty Yineth Olivar Jácome · "
         "USTA 2026.*"
     )
     demo.load(estado_cuota, outputs=cuota)      # actualiza la cuota al abrir la página
